@@ -1,4 +1,4 @@
-# 🎈 Blank app template
+# 🎈 The first app for diplom 2.0
 
 A simple Streamlit app template for you to modify!
 
